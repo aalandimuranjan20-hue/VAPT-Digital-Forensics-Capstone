@@ -1,0 +1,24 @@
+SQL INJECTION ASSESSMENT
+
+Target: Metasploitable 2
+Application: DVWA v1.0.7
+Target IP: 192.168.56.101
+Security Level: Low
+
+1. Normal Input Test
+Input: 1
+Result: Application returned ID 1, First Name admin, Surname admin.
+
+2. Single Quote Test
+Input: 1'
+Result: MySQL syntax error displayed.
+
+3. SQL Injection Test
+Input: 1' OR '1'='1
+Result: MySQL syntax error displayed.
+
+Observation:
+User input affects the SQL query. The application displays database errors, indicating improper input handling.
+
+Conclusion:
+The application requires proper input validation, parameterized SQL queries, and safe error handling.
