@@ -1,0 +1,30 @@
+Command Injection Assessment
+
+
+Targer: DVWA (192.168.56.101)
+Security Level: Low
+
+
+Objective:
+To test whether user input can execute additional operating system commands.
+
+
+Steps Performed:
+1. Opened the DVWA Command Execution page.
+2. Entered the target IP address and submitted it.
+3. Observed successful ping responese.
+4. Tested an additional command using a semicolon separator.
+5. The application returned uid=33(ww-data), confirming command execution.
+
+
+Observation:
+The application executed the additional system command without properly restricting user input 
+
+
+Result:
+OS Command Injection was successfully demonstrated in the isolated lab environment.
+
+
+Recommendation:
+Avoid passing user input directly to operating system commands. Use safe APIs, strict input validation, and least-privilege permissions.
+
