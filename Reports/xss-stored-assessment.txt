@@ -1,0 +1,22 @@
+Stored Cross-Site Scripting (XSS) Assessment
+
+Target: DVWA (192.168.56.101)
+Security Level: Low
+
+Objective:
+To test whether malicious JavaScript can be stored and executed through the comment form.
+
+Steps Performed:
+1. Opened the DVWA Stored XSS page.
+2. Submitted a normal comment.
+3. Tested a JavaScript payload in the message filed.
+4. Refreshed the page to check whether the script executed.
+
+Objservation:
+The JavaScript alert appeared again after refreshing the page, indicating that the payload was stored and executed when the page loaded.
+
+Result:
+Stored Cross-Site Scripting was successfully demonstrated in the isolated lab environment.
+
+Recommendation:
+Validate user input and apply proper output encoding before displaying stored comments.
