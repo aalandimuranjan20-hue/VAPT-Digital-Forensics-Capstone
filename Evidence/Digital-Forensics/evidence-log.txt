@@ -1,0 +1,28 @@
+DIGITAL FORENSICS EVIDENCE LOG
+
+Project: VAPT and Digital Forensics Capstone
+Target: Metasploitable 2
+Target IP: 192.168.56.101
+
+1. Evidence Collection Purpose
+To document and preserve information collected during the authorized security assessment.
+
+2. Evidence Source
+Isolated Metasploitable 2 virtual machine.
+
+3. Evidence Collected
+- Nmap network scan results
+- Service and version information
+- Vulnerability assessment results
+- DVWA security testing reports
+
+4. Evidence Handling
+- Evidence files are stored in the project repository.
+- Original evidence should be preserved.
+- Any analysis or modification should be documented.
+
+5. Current Status
+Evidence log created. Further forensic evidence collection and analysis are pending.
+
+6. Conclusion
+This log provides a record of the evidence sources and materials associated with the capstone project.
