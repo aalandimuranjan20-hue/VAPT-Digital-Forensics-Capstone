@@ -1,0 +1,23 @@
+Brute Force Assessment
+
+Target: DVWA (192.168.56.101)
+Security Level: Low
+
+Objective:
+To check whether the login page protects against repeated incorrect login attempts.
+
+Steps Performed:
+1. Opened the DVWA Brute Force page.
+2. Entered the username admin with an incorrect password.
+3. Observed that the application rejected the login.
+4. Entered the correct credentials and successfully logged in.
+5. Repeated incorrect login attempts.
+
+Observation:
+The application rejected incorrect passwords but did not display an account lockout, CAPTCHA, or warning during the tested attempts.
+
+Result:
+No effective account lockout or CAPTCHA protection was observed during this limited manual test.
+
+Recommendation:
+Implement login rate limiting, temporary account lockout, CAPTCHA after repeated failures, and secure password policies.
