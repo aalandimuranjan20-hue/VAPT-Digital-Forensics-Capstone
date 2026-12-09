@@ -1,0 +1,19 @@
+WIRESHARK PACKET ANALYSIS REPORT
+
+Target: Metasploitable 2
+Target IP: 192.168.56.101
+Kali IP: 192.168.56.103
+Capture Interface: eth1
+Protocol Analyzed: ICMP
+
+Observation:
+1. ICMP Echo Request packets were sent from Kali to Metasploitable.
+2. ICMP Echo Reply packets were received from Metasploitable.
+3. The packet capture showed successful communication between both systems.
+4. The ping test completed with 4 packets transmitted, 4 received, and 0% packet loss.
+
+Evidence:
+Evidence/Network-Analysis/icmp-packet-capture.pcapng
+
+Conclusion:
+Wireshark successfully captured and displayed ICMP request and reply packets, confirming network communication between Kali Linux and the authorized Metasploitable 2 lab target.
