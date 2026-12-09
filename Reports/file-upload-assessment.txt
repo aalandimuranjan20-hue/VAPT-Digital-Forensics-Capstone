@@ -1,0 +1,30 @@
+File Upload Vulnerability Assessment
+
+
+Target: DVWA (192.168.56.101)
+Security Level: Low
+
+
+Objective:
+To test whether the application properly restricts uploaded file types.
+
+
+Step Performed:
+1. Opened the DVWA File Upload page.
+2. Created a harmless PNG image and uploaded it successfully.
+3. Verified that the uploaded image was accessible through the web server.
+4. Created a harmless TXT file and attempted to upload it.
+5. The application accepted the TXT file successfully.
+
+
+Observation:
+The application accepted both PNG and TXT files, even through the form requested an image.
+
+
+Result:
+Improper file type restriction was demonstrated in the isolated lab environment.
+
+
+Recommendation:
+Validate file extensions and actual file content, allow only approved image formats, rename uploaded files, and store uploads outside the web root where possible.
+
