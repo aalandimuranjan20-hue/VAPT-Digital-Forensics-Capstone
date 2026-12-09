@@ -1,0 +1,17 @@
+# Nmap 7.991 scan initiated Wed Dec  9 03:39:04 2026 as: /usr/lib/nmap/nmap --privileged -sT -p 21,22,23,25,53,80,139,445,3306 -oN Reports/network-tcp-scan.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0063s latency).
+
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+23/tcp   open  telnet
+25/tcp   open  smtp
+53/tcp   open  domain
+80/tcp   open  http
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+3306/tcp open  mysql
+MAC Address: 08:00:27:A1:5D:BA (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Wed Dec  9 03:39:08 2026 -- 1 IP address (1 host up) scanned in 3.65 seconds
