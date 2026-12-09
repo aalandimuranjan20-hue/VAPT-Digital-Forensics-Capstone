@@ -1,0 +1,22 @@
+REFLECTION XSS ASSESSMENT
+
+
+Target: Metasploitable 2
+Application: DVWA v1.0.7
+Target IP: 192.168.56.101
+Security Level: Low
+
+1. Normal Input Test
+Input: Aalandi
+Result: Application displayed Hello Aalandi.
+
+2. JavaScript Injection Test
+Input: <script>alert(1)</script>
+Result: Browser displayed an alert popup showing 1.
+
+Observation:
+The application executed JavaScript entered by the user and reflected the input in the response.
+
+Conclusion:
+Reflected Cross-Site Scripting (XSS) was successfully demonstrated. Inout validation and output encoding are required to prevent this vulnerability.
+
