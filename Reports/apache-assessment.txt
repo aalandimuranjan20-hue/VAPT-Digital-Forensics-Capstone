@@ -1,0 +1,20 @@
+# Nmap 7.991 scan initiated Wed Dec  9 00:29:18 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 80 --script http-title,http-headers -oN Reports/apache-assessment.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0017s latency).
+
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+| http-headers: 
+|   Date: Mon, 07 Dec 2026 08:48:24 GMT
+|   Server: Apache/2.2.8 (Ubuntu) DAV/2
+|   X-Powered-By: PHP/5.2.4-2ubuntu5.10
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+|_http-title: Metasploitable2 - Linux
+|_http-server-header: Apache/2.2.8 (Ubuntu) DAV/2
+MAC Address: 08:00:27:A1:5D:BA (Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec  9 00:29:28 2026 -- 1 IP address (1 host up) scanned in 10.10 seconds
