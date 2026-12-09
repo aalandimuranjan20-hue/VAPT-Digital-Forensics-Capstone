@@ -1,0 +1,24 @@
+Cross-Site Request Forgery (CSRF) Assessment
+
+Target: DVWA (192.168.56.101)
+Security Level: Low
+
+Objective:
+To assess whether the password-change function has protection against unauthorized cross-site requests.
+
+Steps Performed:
+1. Opened the DVWA CSRF page.
+2. Entered a new test password in both password fields.
+3. Submitted the password-change request.
+4. Observed the Password Changed confirmation.
+5. Checked the browser URL and observed password-change parameters.
+6. Restored the original test password.
+
+Observation:
+The password-change operation succeeded without any visible CSRF token or additional confirmation.
+
+Result:
+The test indicates that CSRF protection may be missing at Low security. A forged cross-site request was not independently demonstrated.
+
+Recommendation:
+Use anti-CSRF tokens, validate request origin, use appropriate SameSite cookie settings, and require secure session handling.
