@@ -1,0 +1,30 @@
+Local File Inclusion (LFI) Assessment
+
+
+Target: DVWA (192.168.56.101)
+Security Level: Low
+
+
+Objective:
+To test whether the application allows unauthorized access to local server files.
+
+
+Steps Performed:
+1. Opened the DVWA File Inclusion page.
+2. Tested an invalid file path and observed PHP warnings.
+3. Tested directory traversal using a relative path.
+4. Successfully accessed the server's /etc/passwd file.
+
+
+Observation:
+The application displayed cantents of /etc/passwd, including root, www-data, and msfadmin account entries.
+
+
+Result:
+Local File Inclusion (LFI) was successfully demonstrated in the isolated lab environment.
+
+
+Recommendation:
+Restrict file inclusion to approved files, validate input, prevent directory traversal, and disable unnecessary PHP error display.
+
+
