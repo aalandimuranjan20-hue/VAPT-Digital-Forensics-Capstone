@@ -1,0 +1,25 @@
+Blind SQL Injection Assessment
+
+Target: DVWA (192.168.56.101)
+Security Level: Low
+
+Objective:
+To test whether database query results change based on Boolean conditions supplied through user input.
+
+Steps Performed:
+1. Opened the DVWA SQL Injection (Blind) page.
+2. Entered User ID 1 and observed the admin user details.
+3. Entered a true Boolean condition: 1' AND '1'='1.
+4. The application returned the admin user details.
+5. Entered a false Boolean condition: 1' AND '1'='2.
+6. No user details were displayed.
+7. Entered 1' and observed no visible output.
+
+Observation:
+The application responded differently to true and false Boolean conditions.
+
+Result:
+The behavior indicates a possible Boolean-based Blind SQL Injection vulnerability at Low security. Further controlled testing would be needed to confirm it.
+
+Recommendation:
+Use parameterized SQL queries, validate input, and avoid constructing database queries by concatenating user input.
