@@ -32,7 +32,7 @@ The project uses an isolated virtual lab environment to perform authorized secur
 
 | Module | Status |
 |---|---|
-| Python Security Automation | Pending |
+| Python Security Automation | Completed |
 | Networking Fundamentals | Completed |
 | Ethical Hacking and VAPT | Completed |
 | Web Application Security | Completed |
