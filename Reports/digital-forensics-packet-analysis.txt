@@ -1,0 +1,33 @@
+DIGITAL FORENSICS – NETWORK PACKET ANALYSIS REPORT
+
+1. Objective
+To examine the captured network traffic between Kali Linux and the Metasploitable 2 target using Wireshark and TShark.
+
+2. Evidence Details
+Capture file: Evidence/Network-Analysis/icmp-packet-capture.pcapng
+Capture interface: eth1
+Capture format: PCAPNG
+Total packets: 115
+Capture duration: Approximately 976.6 seconds
+
+3. Analysis Performed
+- Protocol hierarchy analysis identified IPv4, TCP, UDP, ICMP, ARP, DHCP, and NetBIOS-related traffic.
+- Endpoint analysis identified Kali (192.168.56.103) and Metasploitable 2 (192.168.56.101), along with broadcast and host-only network traffic.
+- ICMP analysis showed echo requests and replies between Kali and Metasploitable 2.
+- ARP analysis showed address-resolution requests and replies for devices on the host-only network.
+- TCP conversation analysis identified connections involving the target's TCP port 1099.
+- UDP analysis showed NetBIOS and DHCP-related traffic.
+- DHCP analysis showed request and acknowledgement messages involving Kali and the host-only DHCP server.
+- NetBIOS Browser analysis showed announcements identifying METASPLOITABLE and WORKGROUP.
+
+4. Expert Information
+TShark expert analysis reported:
+- 7 TCP warnings related to connection resets (RST).
+- 7 TCP notes related to connection-closing sequences.
+- 7 TCP notes related to connection finishes (FIN).
+These messages indicate TCP connection closure or reset events. They do not independently establish malicious activity.
+
+5. Conclusion
+The packet capture contains network communication, address-resolution activity, DHCP traffic, NetBIOS announcements, ICMP exchanges, and TCP conversations. The analysis documents observed network behavior in the isolated lab. No security incident is concluded from these observations alone.
+
+Evidence file: Evidence/Network-Analysis/icmp-packet-capture.pcapng
