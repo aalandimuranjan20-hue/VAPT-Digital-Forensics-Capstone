@@ -1,0 +1,29 @@
+FILE INTEGRITY MONITORING REPORT
+
+Project: Python Security Automation
+Tool: Python SHA-256 File Integrity Monitor
+
+1. OBJECTIVE
+To detect unauthorized or unexpected changes in files using SHA-256 hashing.
+
+2. TESTS PERFORMED
+
+Test 1: Baseline Creation
+Result: Original SHA-256 hash generated successfully.
+
+Test 2: Unmodified File
+Result: File integrity verified. No changes detected.
+
+Test 3: Modified File
+Result: File modification detected successfully.
+
+3. CONCLUSION
+The Python File Integrity Monitoring tool successfully detected
+changes in the sample file by comparing its current SHA-256 hash
+with the previously stored baseline.
+
+This demonstrates how cryptographic hashing can help monitor
+file integrity and identify unexpected modifications.
+
+Note: Testing was performed on a local sample file.
+

@@ -1,0 +1,29 @@
+SECURITY LOG ANALYSIS REPORT
+
+Project: Python Security Automation
+Tool: Python Automated Security Log Analyzer
+
+1. OBJECTIVE
+To analyze authentication logs and identify repeated failed login attempts.
+
+2. TEST DATA
+Synthetic authentication logs containing successful and failed login events.
+
+3. ANALYSIS RESULTS
+Total Failed Login Attempts: 6
+
+Failed Attempts by User:
+- guest: 1
+- admin: 3
+- root: 1
+- test: 1
+
+4. SUSPICIOUS ACTIVITY
+The analyzer detected 3 failed login attempts for the admin account.
+A warning was generated for repeated failed login attempts.
+
+5. CONCLUSION
+The Python Security Log Analyzer successfully counted failed
+login attempts and identified repeated failures for the admin account.
+
+Note: Testing used fictional log entries. No real attack was performed.
