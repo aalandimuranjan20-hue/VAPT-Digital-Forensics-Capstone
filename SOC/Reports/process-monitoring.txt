@@ -1,0 +1,24 @@
+SOC PROCESS MONITORING REPORT
+
+1. Objective
+Review running processes on Kali Linux to identify unexpected or resource-intensive activity.
+
+2. Tool Used
+ps aux --sort=-%cpu
+
+3. Observed Processes
+- Firefox ESR: Web browser processes.
+- Xorg: Graphical display server.
+- LightDM: Display manager.
+- XFCE: Desktop environment processes.
+- VBoxClient: VirtualBox integration processes.
+- QTerminal: Terminal application.
+
+4. Assessment
+The displayed processes are consistent with normal desktop and VirtualBox activity. No clearly suspicious process was identified in the reviewed output.
+
+5. Conclusion
+Initial process monitoring was completed. Further investigation would be required to determine whether any unfamiliar process is malicious.
+
+Environment: Kali Linux
+Project: VAPT and Digital Forensics Capstone

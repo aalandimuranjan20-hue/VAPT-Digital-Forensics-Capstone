@@ -1,0 +1,24 @@
+SOC FIREWALL ASSESSMENT REPORT
+
+1. Objective
+Inspect the Kali Linux firewall configuration and identify active traffic-filtering rules.
+
+2. Tools Used
+- UFW status check
+- nftables ruleset inspection
+- iptables rule inspection
+
+3. Findings
+- UFW was not installed on the system.
+- The nftables command displayed no loaded rules.
+- The inspected iptables ruleset contained no additional filtering rules.
+- INPUT, FORWARD, and OUTPUT default policies were ACCEPT.
+
+4. Assessment
+The inspected firewall configurations do not show active packet-filtering rules. The default iptables policies allow traffic. Other firewall mechanisms or network-level controls were not assessed.
+
+5. Conclusion
+The host's inspected firewall rules provide no visible traffic filtering. Firewall configuration should be reviewed and appropriate protections considered.
+
+Environment: Kali Linux
+Project: VAPT and Digital Forensics Capstone

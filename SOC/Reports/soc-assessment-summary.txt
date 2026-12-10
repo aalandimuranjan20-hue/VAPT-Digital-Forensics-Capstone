@@ -1,0 +1,38 @@
+SECURITY OPERATIONS CENTER (SOC) ASSESSMENT SUMMARY
+
+Project: VAPT and Digital Forensics
+
+1. LOG ANALYSIS
+Reviewed Kali Linux system journal for authentication and system events.
+
+2. AUTHENTICATION MONITORING
+Identified three local authentication failures involving sudo,
+password change and screensaver authentication.
+
+3. PROCESS MONITORING
+Reviewed running processes. No obviously suspicious process
+was identified in the inspected output.
+
+4. SERVICE MONITORING
+Reviewed running system services and documented the findings.
+
+5. FIREWALL ASSESSMENT
+Reviewed UFW, nftables and iptables.
+No active filtering rules were visible in the inspected rulesets.
+
+6. THREAT DETECTION
+Developed a Python script to identify and count authentication failures.
+The script successfully detected three events.
+
+7. INCIDENT RESPONSE
+Created an incident response playbook covering identification,
+analysis, containment, eradication, recovery and documentation.
+
+OVERALL CONCLUSION
+The SOC assessment demonstrated basic security monitoring,
+log analysis, threat detection and incident response practices.
+No confirmed cyberattack was identified during this assessment.
+
+LIMITATIONS
+The assessment was performed on a Kali Linux virtual machine.
+The findings represent only the logs and system state reviewed.

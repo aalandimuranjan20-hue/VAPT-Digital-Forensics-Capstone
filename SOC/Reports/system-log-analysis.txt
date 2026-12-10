@@ -1,0 +1,25 @@
+SOC SYSTEM LOG ANALYSIS REPORT
+
+1. Objective
+Review Kali Linux system logs to identify authentication activity, login sessions, system events, warnings, and possible suspicious behavior.
+
+2. Log Sources
+- systemd journal using journalctl
+- Login history using last
+
+3. Findings
+- Sudo commands and administrative sessions were recorded.
+- Routine CRON scheduled tasks were observed.
+- NetworkManager recorded a DHCP lease for Kali at 192.168.56.103.
+- Local graphical login sessions were present.
+- No matching failed-password, authentication-failure, or invalid-user entries were found in the available journal logs for the reviewed period.
+- One warning reported that gkr-pam could not locate a daemon control file.
+
+4. Assessment
+The reviewed entries mainly show routine system activity. The gkr-pam warning alone does not establish a security incident. The available logs did not show clear evidence of suspicious authentication activity.
+
+5. Conclusion
+Initial SOC log review was completed using journalctl and last. Continued monitoring and review of additional logs are recommended.
+
+Environment: Kali Linux
+Project: VAPT and Digital Forensics Capstone

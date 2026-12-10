@@ -1,0 +1,28 @@
+SOC SERVICE MONITORING REPORT
+
+1. Objective
+Review running system services on Kali Linux to identify unexpected services.
+
+2. Tool Used
+systemctl --type=service --state=running --no-pager
+
+3. Findings
+A total of 20 running services were listed during the review.
+
+Important observed services:
+- NetworkManager: Manages network connections.
+- cron: Executes scheduled tasks.
+- systemd-journald: Collects system logs.
+- lightdm: Provides graphical login.
+- dbus: Supports communication between system services.
+- virtualbox-guest-utils: Provides VirtualBox guest integration.
+- udisks2: Manages storage devices.
+
+4. Assessment
+The displayed services appear consistent with normal Kali Linux desktop and VirtualBox operation. No obviously suspicious service was identified from this listing alone.
+
+5. Conclusion
+Initial service monitoring was completed. Unknown services should be investigated by checking their executable paths, configuration, and purpose.
+
+Environment: Kali Linux
+Project: VAPT and Digital Forensics Capstone

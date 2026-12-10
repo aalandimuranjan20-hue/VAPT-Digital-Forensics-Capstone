@@ -1,0 +1,42 @@
+INCIDENT RESPONSE PLAYBOOK
+Project: VAPT and Digital Forensics
+
+1. IDENTIFICATION
+- Review authentication failure logs.
+- Identify affected user accounts and timestamps.
+- Check whether events are local or remote.
+- Correlate events with system and network logs.
+
+2. ANALYSIS
+- Count repeated authentication failures.
+- Check for unusual login activity.
+- Review running processes and active network connections.
+- Determine whether the activity is suspicious.
+
+3. CONTAINMENT
+- If unauthorized access is confirmed, isolate the affected system.
+- Disable or secure compromised accounts.
+- Preserve relevant logs and evidence.
+
+4. ERADICATION
+- Remove confirmed malicious files or processes.
+- Correct the identified security weakness.
+- Reset compromised credentials.
+
+5. RECOVERY
+- Restore normal system operation.
+- Verify security settings.
+- Monitor the system for recurring suspicious activity.
+
+6. DOCUMENTATION
+- Record timestamps, findings and actions.
+- Preserve evidence and calculate checksums.
+- Prepare an incident report.
+
+CURRENT LAB FINDING
+Three local authentication failures were detected.
+No unauthorized access or cyberattack was established.
+
+CONCLUSION
+This playbook provides a structured process for handling
+and documenting potential security incidents.

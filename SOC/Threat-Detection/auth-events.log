@@ -1,0 +1,3 @@
+Dec 06 23:35:44 kali sudo[5973]: pam_unix(sudo:auth): authentication failure; logname=kali uid=1000 euid=0 tty=/dev/pts/0 ruser=kali rhost=  user=kali
+Dec 06 23:43:44 kali passwd[8578]: pam_unix(passwd:chauthtok): authentication failure; logname=kali uid=1000 euid=0 tty= ruser= rhost=  user=kali
+Dec 08 08:57:03 kali xfce4-screensaver-dialog[20486]: pam_unix(xfce4-screensaver:auth): authentication failure; logname=kali uid=1000 euid=1000 tty=:0.0 ruser= rhost=  user=kali

@@ -1,0 +1,20 @@
+THREAT DETECTION REPORT
+
+Tool: Python Authentication Event Detector
+Evidence: SOC/Threat-Detection/auth-events.log
+
+Detection Results:
+1. Sudo authentication failures: 1
+2. Password-change failures: 1
+3. Screensaver authentication failures: 1
+
+Total authentication failures: 3
+
+Assessment:
+The script successfully identified three authentication failures.
+The event count is low. These events do not independently prove
+unauthorized access or a cyberattack.
+
+Conclusion:
+The Python-based detection tool is functioning correctly.
+Continued monitoring is recommended.

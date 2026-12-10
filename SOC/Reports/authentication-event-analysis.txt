@@ -1,0 +1,28 @@
+SOC AUTHENTICATION AND SYSTEM EVENT ANALYSIS
+
+1. Objective
+Investigate authentication failures and system warnings recorded in the Kali Linux journal.
+
+2. Authentication Findings
+- Two password-check failures were recorded for the Kali user on December 6.
+- Sudo recorded three incorrect password attempts.
+- The associated command was apt update.
+- These records are consistent with local password-entry failures. They do not establish a remote attack.
+
+3. System Event Findings
+- Multiple systemd watchdog timeouts were recorded.
+- Kernel RCU thread starvation warnings were observed.
+- Some system services were terminated with SIGABRT.
+- The system journal reported an unclean shutdown or journal corruption and restarted.
+
+4. Memory Investigation
+A search of kernel logs for out-of-memory events, OOM messages, and killed processes returned no matching entries in the reviewed time interval.
+
+5. Assessment
+The available evidence shows local authentication failures and system stability warnings. The cause of the system warnings remains undetermined. No remote compromise is established by these records.
+
+6. Conclusion
+Authentication and system-event analysis was completed using journalctl. Further system performance and stability investigation may be useful.
+
+Environment: Kali Linux
+Project: VAPT and Digital Forensics Capstone
