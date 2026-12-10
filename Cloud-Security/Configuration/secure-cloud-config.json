@@ -1,0 +1,14 @@
+{
+  "storage": {
+    "public_access": false,
+    "encryption_enabled": true
+  },
+  "iam": {
+    "admin_access": false,
+    "wildcard_permissions": false
+  },
+  "network": {
+    "ssh_access": "192.168.56.103/32",
+    "firewall_enabled": true
+  }
+}

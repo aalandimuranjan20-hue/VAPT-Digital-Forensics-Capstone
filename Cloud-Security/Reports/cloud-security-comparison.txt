@@ -1,0 +1,35 @@
+CLOUD SECURITY CONFIGURATION COMPARISON
+
+Project: VAPT & Digital Forensics Capstone
+Tool: Python Cloud Security Scanner
+
+1. OBJECTIVE
+To compare vulnerable and secure cloud configurations.
+
+2. SCAN RESULTS
+
+Vulnerable Configuration:
+Total issues detected: 6
+
+Secure Configuration:
+Total issues detected: 0
+
+3. SECURITY IMPROVEMENTS
+
+1. Public storage access disabled.
+2. Storage encryption enabled.
+3. Administrative access restricted.
+4. IAM wildcard permissions removed.
+5. SSH access restricted to a trusted IP.
+6. Firewall protection enabled.
+
+4. CONCLUSION
+
+The vulnerable configuration contained six security issues.
+After applying the security improvements, the scanner detected
+zero configured issues in the secure sample.
+
+This demonstrates the importance of secure cloud configuration,
+least-privilege access, encryption, and network protection.
+
+Note: This was a simulated local assessment, not a real cloud audit.

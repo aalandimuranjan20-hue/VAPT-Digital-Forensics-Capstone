@@ -1,0 +1,25 @@
+CLOUD SECURITY MODULE
+Project: End-to-End Cybersecurity Operations, VAPT & Digital Forensics
+
+1. OBJECTIVE
+To understand cloud security concepts and identify common cloud configuration risks.
+
+2. SCOPE
+This module covers:
+- Cloud service models (IaaS, PaaS, SaaS).
+- Identity and Access Management (IAM).
+- Cloud storage security.
+- Network security and firewall rules.
+- Cloud misconfiguration risks.
+- Security monitoring and incident response.
+
+3. TOOLS
+- Kali Linux
+- Python
+- Git and GitHub
+
+4. PRACTICAL APPROACH
+A local security assessment will be performed using sample cloud configuration files. No real cloud account or external system will be accessed.
+
+5. EXPECTED OUTCOME
+Understand common cloud security risks and document suitable security recommendations.

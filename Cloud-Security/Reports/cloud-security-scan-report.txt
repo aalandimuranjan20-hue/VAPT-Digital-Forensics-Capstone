@@ -1,0 +1,38 @@
+CLOUD SECURITY SCAN REPORT
+
+Project: VAPT & Digital Forensics Capstone
+Assessment Type: Simulated Cloud Configuration Assessment
+Tool: Python Cloud Security Scanner
+
+1. SCAN SUMMARY
+
+Total security issues detected: 6
+
+2. FINDINGS
+
+1. HIGH - Public cloud storage access enabled.
+   Recommendation: Disable public access.
+
+2. HIGH - Storage encryption disabled.
+   Recommendation: Enable encryption for stored data.
+
+3. MEDIUM - Administrative access enabled.
+   Recommendation: Apply least-privilege access.
+
+4. HIGH - IAM wildcard permissions enabled.
+   Recommendation: Restrict permissions to required resources.
+
+5. HIGH - SSH access open to all IP addresses.
+   Recommendation: Restrict SSH access to trusted IP addresses.
+
+6. HIGH - Firewall protection disabled.
+   Recommendation: Enable appropriate firewall rules.
+
+3. CONCLUSION
+
+The simulated cloud configuration contains six security weaknesses.
+Applying the recommended security controls can reduce exposure
+and improve cloud security.
+
+Note: This assessment used a sample configuration file.
+No real cloud infrastructure was tested.
