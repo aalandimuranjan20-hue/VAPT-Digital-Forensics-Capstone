@@ -37,7 +37,7 @@ The project uses an isolated virtual lab environment to perform authorized secur
 | Ethical Hacking and VAPT | Completed |
 | Web Application Security | Completed |
 | Security Operations Center (SOC) | Completed |
-| Cloud Security | Pending |
+| Cloud Security | Completed |
 | Digital Forensics | Completed |
 
 ## Key Practical Work
